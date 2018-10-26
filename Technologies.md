@@ -14,6 +14,7 @@ Used Python OpenCV to make basic broom MIDI instrument. Contour detection and mi
 <a name="ESP32">
 
 ## ESP32
+The ESP32 is a super cheap (less than $10) board designed for IoT applications. The board has 10 pins for capacitive sensing, which make for buttons that can be hidden away in ordinary objects. 
 Tested ESP32 as MIDI controller over WiFi via MQTT
 
 ![](https://makeradvisor.com/wp-content/uploads/2017/10/esp32-board-bg.jpg)
@@ -35,4 +36,3 @@ MessageQueue Telemetry Transport (MQTT)
 MQTT Broker. 
 
 I had issues installing via home-brew – the install tries to symlink to sbin, which no longer exists by default in macOS. Was able to get it up and running by manually creating `sbin` and starting via launchctl with `$ brew services start mosquitto`
-
