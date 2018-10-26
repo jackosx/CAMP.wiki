@@ -9,20 +9,24 @@
 ## OpenCV
 Used Python OpenCV to make basic broom MIDI instrument. Contour detection and min bounding box used to determine hand position on bright blue broom – was a little slow/unresponsive.
 
-__References__
-
-[OpenCV Intro to Contours](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_imgproc/py_contours/py_contours_begin/py_contours_begin.html#contours-getting-started)
+ * [OpenCV Intro to Contours](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_imgproc/py_contours/py_contours_begin/py_contours_begin.html#contours-getting-started)
 
 <a name="ESP32">
 
 ## ESP32
 Tested ESP32 as MIDI controller over WiFi via MQTT
 
+![](https://makeradvisor.com/wp-content/uploads/2017/10/esp32-board-bg.jpg)
+
 <a name="MQTT">
 
 ## MQTT
 
 MessageQueue Telemetry Transport (MQTT)
+
+![MQTT Diagram](https://s3.amazonaws.com/www.appcelerator.com.images/MQTT_1.png)
+
+[Official Protocol Overview](https://mosquitto.org/man/mqtt-7.html)
 
 <a name="mosquitto">
 
@@ -31,5 +35,4 @@ MessageQueue Telemetry Transport (MQTT)
 MQTT Broker. 
 
 I had issues installing via home-brew – the install tries to symlink to sbin, which no longer exists by default in macOS. Was able to get it up and running by manually creating `sbin` and starting via launchctl with `$ brew services start mosquitto`
-
 
