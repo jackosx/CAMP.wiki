@@ -1,1 +1,2 @@
+The pinout for the ESP32 board we are using. In particular, we care about the 10 "touch" pins, which can be used for capacitive sensing. Eventually we will use additional GPIO pins for indicator LEDs and additional sensors, i.e. gyros or accelerometers.
 ![Pinout](https://raw.githubusercontent.com/playelek/pinout-doit-32devkitv1/master/pinoutDOIT32devkitv1.png)
