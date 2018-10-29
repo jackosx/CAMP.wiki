@@ -7,13 +7,19 @@
 <a name="opencv">
 
 ## OpenCV
-Used Python OpenCV to make basic broom MIDI instrument. Contour detection and min bounding box used to determine hand position on bright blue broom – was a little slow/unresponsive.
+Used Python OpenCV to make basic broom MIDI instrument. Contour detection and min bounding box used to determine hand position on a red broom – was a little slow/unresponsive.
 
 ![](https://d1wuojemv4s7aw.cloudfront.net/items/0k1B423a1g18303W3Q30/Screen%20Recording%202018-10-29%20at%2012.50%20PM.gif?X-CloudApp-Visitor-Id=3197085&v=5ff8b9e0)
 
+When thresholding images, it is easier to use the HSV color space rather than RGB. 
+
+![HSV Cylinder](https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/HSV_color_solid_cylinder_saturation_gray.png/197px-HSV_color_solid_cylinder_saturation_gray.png)
+
+A range of hue values is easier to set intervals in, as colors are intuitively distributed along 1 axis, as opposed to RGB which can be more difficult to interpolate in. One tricky issue can arise when trying to select a range of reds. These values wrap around the ends of acceptable values, so either [0-16] and [230-225] can be selected, or the colors can be inverted and a single strip of values in the middle of ~H can be selected.
+
  * [OpenCV Intro to Image Thresholding](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_thresholding/py_thresholding.html)
  * [OpenCV Intro to Contours](https://docs.opencv.org/3.0-beta/doc/py_tutorials/py_imgproc/py_contours/py_contours_begin/py_contours_begin.html#contours-getting-started)
-
+ * [OpenCV Contour Analysis](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_contours/py_contour_features/py_contour_features.html)
 <a name="ESP32">
 
 ## ESP32
