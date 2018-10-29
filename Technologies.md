@@ -32,11 +32,10 @@ Tested ESP32 as MIDI controller over WiFi via MQTT
 
 ## MQTT
 
-MessageQueue Telemetry Transport (MQTT)
+MessageQueue Telemetry Transport (MQTT) can be used to quickly pass message between out host machine/synthesizer and ESP32 instruments over WiFi. See the [Official Protocol Overview](https://mosquitto.org/man/mqtt-7.html)
 
 ![MQTT Diagram](https://s3.amazonaws.com/www.appcelerator.com.images/MQTT_1.png)
 
-[Official Protocol Overview](https://mosquitto.org/man/mqtt-7.html)
 
 <a name="mosquitto">
 
