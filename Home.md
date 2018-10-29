@@ -9,3 +9,5 @@ The goal of this project is to build a system that allows non-musicians to fulfi
 A central synthesizer hub will simultaneously examine all instrument inputs, and adjust musical output to be cohesive and resemble a practiced performance.
 
 The central issue will be balancing the amount the system "assists" or corrects users, while still providing them with a satisfying degree of control over their performance.
+
+See the [Technologies page](https://github.com/jackosx/CAMP/wiki/Technologies) for specifics on implementation.
