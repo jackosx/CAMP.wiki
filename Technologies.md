@@ -24,7 +24,7 @@ A range of hue values is easier to set intervals in, as colors are intuitively d
 
 ## ESP32
 The ESP32 is a super cheap (less than $10) board designed for IoT applications. The board has 10 pins for capacitive sensing, which make for buttons that can be hidden away in ordinary objects. 
-Tested ESP32 as MIDI controller over WiFi via MQTT
+Tested ESP32 as MIDI controller over WiFi via MQTT.
 
 ![](https://makeradvisor.com/wp-content/uploads/2017/10/esp32-board-bg.jpg)
 
@@ -32,7 +32,7 @@ Tested ESP32 as MIDI controller over WiFi via MQTT
 
 ## MQTT
 
-MessageQueue Telemetry Transport (MQTT) can be used to quickly pass message between out host machine/synthesizer and ESP32 instruments over WiFi. See the [Official Protocol Overview](https://mosquitto.org/man/mqtt-7.html)
+MessageQueue Telemetry Transport (MQTT) can be used to quickly pass message between out host machine/synthesizer and ESP32 instruments over WiFi. The the system is composed of a multiple Clients and a Broker that distributes messages between them, as diagrammed below. See the [Official Protocol Overview](https://mosquitto.org/man/mqtt-7.html) for details on how these messages work.
 
 ![MQTT Diagram](https://s3.amazonaws.com/www.appcelerator.com.images/MQTT_1.png)
 
@@ -43,4 +43,4 @@ MessageQueue Telemetry Transport (MQTT) can be used to quickly pass message betw
 
 MQTT Broker. 
 
-I had issues installing via home-brew – the install tries to symlink to sbin, which no longer exists by default in macOS. Was able to get it up and running by manually creating `sbin` and starting via launchctl with `$ brew services start mosquitto`
+I had issues installing via home-brew – the install tries to symlink to sbin, which no longer exists by default in macOS. Was able to get it up and running by manually creating `sbin` and starting via launchctl with `$ brew services start mosquitto`.
