@@ -3,6 +3,7 @@
 - [ESP32](#ESP32)
 - [MQTT](#MQTT)
 - [Mosquitto](#mosquitto)
+- [MIDI](#midi)
 
 <a name="opencv">
 
@@ -45,3 +46,10 @@ In our system, the instruments and synthesizer will be clients, and the broker w
 MQTT Broker. 
 
 I had issues installing via home-brew – the install tries to symlink to sbin, which no longer exists by default in macOS. Was able to get it up and running by manually creating `sbin` and starting via launchctl with `$ brew services start mosquitto`.
+
+<a name="midi">
+
+## MIDI
+
+Rather than playing back samples, CAMP will rely on additional software to synthesize MIDI messages to produce realistic instrument sounds. See a more in-depth explanation on the [MIDI page](https://github.com/jackosx/CAMP/wiki/MIDI).
+
