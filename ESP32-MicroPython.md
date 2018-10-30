@@ -1,7 +1,10 @@
+MicroPython is a subset of Python suitable for running on devices such as the ESP32. It allows us to noodle
+around in a REPL, perfect for rapid prototyping and trying out new ideas.
+
 * [Set Up MicroPython on ESP32](https://boneskull.com/micropython-on-esp32-part-2/)
 * [MicroPython MQTT](https://boneskull.com/micropython-on-esp32-part-2/)
 
-MicroPython Default Help Message
+The MicroPython help message is a great intro:
 ```
 Welcome to MicroPython on the ESP32!
 
