@@ -1,6 +1,6 @@
-_This page will be updated with more specific design details over time_
-
 A single "broom-based" instrument will fulfill the guitar and bass guitar roles. 
+
+_This page will be updated with more specific design details over time_
 
 ## Computer Vision
 Originally, we explored the idea of using CV for controls. There was a bit of lag between the user moving their hands and the note adjusting. The contour recognition was also jumpy, causing random notes to play.
