@@ -14,5 +14,6 @@ As you may have realized by now, MIDI is both incredibly powerful and incredibly
 
 # MIDI and Our Project
 What this means for our project is that we can take the action of a user strumming a broom handle, and translate that into MIDI data, which we can then feed through a DAW to produce a realistic-sounding guitar chord.
+![MIDI Diagram](https://github.com/jackosx/CAMP/blob/master/docs/assets/MIDI%20Diagram.jpeg)
 
 ### RTMidi
