@@ -1,5 +1,3 @@
-# Broom Guitar
-
 _This page will be updated with more specific design details over time_
 
 A single "broom-based" instrument will fulfill the guitar and bass guitar roles. 
