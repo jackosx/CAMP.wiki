@@ -37,7 +37,7 @@ MessageQueue Telemetry Transport (MQTT) can be used to quickly pass message betw
 
 ![MQTT Diagram](https://s3.amazonaws.com/www.appcelerator.com.images/MQTT_1.png)
 
-In our system, the instruments and synthesizer will be clients, and the broker will likely run on the synthesizer as well.
+In our system, the instruments and synthesizer will be clients. The broker will run on a Raspberry Pi broadcasting as an Access Point. This allows the ESP32 boards to automatically connect to the system as long as the Pi is running nearby. _This is necessary because the Tufts network does not play nice with MQTT messages, so we use our own portable network_
 
 <a name="mosquitto">
 
@@ -52,4 +52,3 @@ I had issues installing via home-brew – the install tries to symlink to sbin,
 ## MIDI
 
 Rather than playing back samples, CAMP will rely on additional software to synthesize MIDI messages to produce realistic instrument sounds. See a more in-depth explanation on the [MIDI page](https://github.com/jackosx/CAMP/wiki/MIDI).
-
