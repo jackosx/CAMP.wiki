@@ -1,0 +1,1 @@
+The Pi broadcasts its own Wifi Access Point, and hosts the MQTT broker. 
