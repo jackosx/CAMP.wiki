@@ -1,5 +1,3 @@
-_Update: The school's network is not conducive to communicating via MQTT, hence we will be abandoning the MicroPython route and using Bluetooth instead (MP does not have BT)_ 
-
 MicroPython is a subset of Python suitable for running on devices such as the ESP32. It allows us to noodle
 around in a REPL, perfect for rapid prototyping and trying out new ideas.
 
