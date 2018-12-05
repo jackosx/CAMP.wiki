@@ -53,6 +53,7 @@ Entering MicroPython REPL:
 
 `$ screen /dev/tty.SLAB_USBtoUART 115200`
 
+End screen session with `CTRL+a, CTRL+\`
 
 Putting on Python files with `ampy`:
 
