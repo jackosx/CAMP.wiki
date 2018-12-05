@@ -41,3 +41,19 @@ Control commands:
 For further help on a specific object, type help(obj)
 For a list of available modules, type help('modules')
 ```
+
+## Useful Commands:
+
+Flashing the board with MicroPython (path may differ depending on your download):
+
+` $esptool.py --chip esp32 -p /dev/tty.SLAB_USBtoUART write_flash -z 0x1000 ~/Downloads/esp32-20180511-v1.9.4.bin`
+
+
+Entering MicroPython REPL:
+
+`$ screen /dev/tty.SLAB_USBtoUART 115200`
+
+
+Putting on Python files with `ampy`:
+
+`$ ampy -p /dev/tty.SLAB_USBtoUART put boot.py`
